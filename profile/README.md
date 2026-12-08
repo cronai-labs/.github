@@ -1,6 +1,6 @@
 # CronAI Labs
 
-**You design the flow. The machine runs it.**
+**Intelligence, scheduled.** For humans who think ahead. For agents that work ahead.
 
 Open-source tools from [CronAI](https://www.cronai.de), a founder-led software company in Munich. Each one keeps the person who designed a system able to see what it actually did.
 
