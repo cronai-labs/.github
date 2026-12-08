@@ -1,15 +1,24 @@
 # CronAI Labs
 
-Open-source tools from [CronAI](https://www.cronai.de), a founder-led software company in Munich. A person designs the flow, the machine runs it, and the record shows what it did.
+**You design the flow. The machine runs it.**
+
+Open-source tools from [CronAI](https://www.cronai.de), a founder-led software company in Munich. Each one keeps the person who designed a system able to see what it actually did.
 
 ## Projects
 
-| Project | What it is | Status |
+| Project | What it does | Release |
 |---|---|---|
-| [VaultOre](https://github.com/cronai-labs/vaultore) | Runs workflows written as Markdown notes in Obsidian: TypeScript, shell and AI cells, each code cell in its own container, results written back under the cell, on a cron schedule. | [![release](https://img.shields.io/github/v/release/cronai-labs/vaultore?sort=semver&label=)](https://github.com/cronai-labs/vaultore/releases/latest) · in Obsidian's community plugins |
-| [Ore](https://github.com/cronai-labs/ore-spec) | The open format behind VaultOre: executable workflow notes in Markdown that declare their permissions before anything runs. Specification, CC BY 4.0. | Draft · [![release](https://img.shields.io/github/v/release/cronai-labs/ore-spec?sort=semver&label=)](https://github.com/cronai-labs/ore-spec/releases/latest) |
-| [OKF Vault Kit](https://github.com/cronai-labs/okf-vault-kit) | An Obsidian vault that is also an Open Knowledge Format bundle — on-device hybrid search, a local 2B model over MCP, and an explicit knowledge graph. Search and the model run on your machine by default. | Alpha · [![release](https://img.shields.io/github/v/release/cronai-labs/okf-vault-kit?sort=semver&label=)](https://github.com/cronai-labs/okf-vault-kit/releases/latest) |
-| [schriftsatz](https://github.com/cronai-labs/schriftsatz) | Markdown to print-ready PDF via pandoc and XeLaTeX — content-measured table widths, and a text layer that survives extraction. | [![release](https://img.shields.io/github/v/release/cronai-labs/schriftsatz?sort=semver&label=)](https://github.com/cronai-labs/schriftsatz/releases/latest) · `brew install cronai-labs/tap/schriftsatz` |
+| [VaultOre](https://github.com/cronai-labs/vaultore) | A Markdown-native workflow engine for Obsidian. Workflows are notes: they declare their permissions, run their code in containers, and write their results back into the vault, on a schedule if you like. | [![release](https://img.shields.io/github/v/release/cronai-labs/vaultore?sort=semver&label=)](https://github.com/cronai-labs/vaultore/releases/latest) · in Obsidian's community plugins |
+| [Ore](https://github.com/cronai-labs/ore-spec) | The open format behind VaultOre: Markdown files whose cells run in order and write their results back into the note. Specification, CC BY 4.0. | [![release](https://img.shields.io/github/v/release/cronai-labs/ore-spec?sort=semver&label=)](https://github.com/cronai-labs/ore-spec/releases/latest) |
+| [OKF Vault Kit](https://github.com/cronai-labs/okf-vault-kit) | An Obsidian vault that is also an Open Knowledge Format bundle, with on-device hybrid search, a local model that reads and edits the vault over MCP, and an explicit knowledge graph. | [![release](https://img.shields.io/github/v/release/cronai-labs/okf-vault-kit?sort=semver&label=)](https://github.com/cronai-labs/okf-vault-kit/releases/latest) |
+| [schriftsatz](https://github.com/cronai-labs/schriftsatz) | Markdown to print-ready PDF, tagged PDF/A or PDF/UA, through pandoc and XeLaTeX, with a text layer that survives extraction. | [![release](https://img.shields.io/github/v/release/cronai-labs/schriftsatz?sort=semver&label=)](https://github.com/cronai-labs/schriftsatz/releases/latest) · `brew install cronai-labs/tap/schriftsatz` |
+
+## What they have in common
+
+- **Plain text is the source.** Workflows, knowledge and documents are Markdown files you can read, diff and keep.
+- **Declared before it runs.** An Ore workflow states what its cells may do (reach the network, read the vault, write to it) before anything runs, and the runner holds it to that.
+- **What ran stays visible.** Results come back into the note they came from, with a record of every run beside them.
+- **Your machine by default.** OKF Vault Kit's search and its model run locally unless you choose otherwise.
 
 ## Infrastructure
 
@@ -20,10 +29,8 @@ Open-source tools from [CronAI](https://www.cronai.de), a founder-led software c
 
 ## How we work
 
-Every change reaches `main` through a pull request: one issue, one branch, one squash commit.
-Conventional Commits, automated semver, and a single required CI check per repository. The
-conventions live in [CONTRIBUTING.md](https://github.com/cronai-labs/.github/blob/main/CONTRIBUTING.md).
+Every change reaches `main` through a pull request: one issue, one branch, one squash commit, and nothing merges until the repository's required checks pass. Conventional Commits and automated semver; the conventions live in [CONTRIBUTING.md](https://github.com/cronai-labs/.github/blob/main/CONTRIBUTING.md).
 
 ## Security
 
-Please report vulnerabilities privately — see [SECURITY.md](https://github.com/cronai-labs/.github/blob/main/SECURITY.md).
+Please report vulnerabilities privately: see [SECURITY.md](https://github.com/cronai-labs/.github/blob/main/SECURITY.md).
