@@ -1,8 +1,10 @@
-# CronAI Labs
+# CronAI
 
 **Intelligence, scheduled.** For humans who think ahead. For agents that work ahead.
 
-Open-source tools from [CronAI](https://www.cronai.de), a founder-led software company in Munich. Each one keeps the person who designed a system able to see what it actually did.
+[CronAI](https://www.cronai.de/en) is a founder-led software engineering company in Munich. We build cronai.app and open-source tools, and each one lets you see what it did.
+
+**[cronai.app](https://www.cronai.de/en/app)** runs AI workflows on your schedule and keeps a record of every run: what ran, when, and how it ended. Access is by invitation, for business use. Its [documentation](https://www.cronai.app/docs/101) and [API reference](https://www.cronai.app/docs/api) are public.
 
 ## Projects
 
